@@ -1,0 +1,13 @@
+{
+  "name": "mimos-da-princesa",
+  "version": "1.0.0",
+  "description": "Site Mimos da Princesa",
+  "main": "index.js",
+  "scripts": {
+    "build": "node build.js",
+    "start": "npx live-server ."
+  },
+  "dependencies": {
+    "live-server": "^1.2.2"
+  }
+}
